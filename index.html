@@ -342,7 +342,8 @@ const contests = [
     "url": "https://cms.math.ca/competitions/comc/",
     "desc": "Canada's most prestigious high school math contest. Top scorers advance to the Canadian Math Olympiad and can represent Canada internationally.",
     "featured": true,
-    "rev": true
+    "rev": true,
+    "closed": true
   },
   {
     "name": "Canadian Mathematical Olympiad (CMO)",
@@ -379,7 +380,8 @@ const contests = [
     "url": "https://cms.math.ca/competitions/cjmc/",
     "desc": "Canadian math competition open to Grades K–8, with questions based on Grades 5–8 curriculum. A fun fall activity to build problem-solving skills.",
     "featured": false,
-    "rev": true
+    "rev": true,
+    "closed": true
   },
   {
     "name": "Canada Lynx Mathematical Competition (CLMC)",
@@ -398,7 +400,8 @@ const contests = [
     "url": "https://cms.math.ca/competitions/clmc/",
     "desc": "Open to all K–12 students but designed for Grades 7–12; based on Grades 7–11 curriculum. Serves as a warm-up for the COMC in October.",
     "featured": false,
-    "rev": true
+    "rev": true,
+    "closed": true
   },
   {
     "name": "CEMC Gauss Contests",
@@ -549,7 +552,8 @@ const contests = [
     "url": "https://maa.org/math-competitions",
     "desc": "AMC 10/12 for Grades 10–12; widely written in Canadian schools as a pathway to higher math competitions.",
     "featured": false,
-    "rev": true
+    "rev": true,
+    "closed": true
   },
   {
     "name": "Fraser Institute Student Essay Contest",
@@ -1055,7 +1059,8 @@ const contests = [
     "desc": "International juried art contest open to all countries for artists aged 4–17, judged on original style and artistic value.",
     "featured": false,
     "intl": true,
-    "rev": false
+    "rev": false,
+    "closed": true
   },
   {
     "name": "International Research Olympiad (IRO)",
@@ -1143,6 +1148,7 @@ function toggleUpcoming() {
 }
 
 function isUpcoming(c) {
+  if (c.closed) return false; // this year's round is over and next year's dates aren't announced yet
   if (!c.deadlineSort) return true; // no exact date known — always show, can't confirm it's past
   return new Date(c.deadlineSort + "T23:59:59") >= TODAY;
 }
