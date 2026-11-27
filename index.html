@@ -240,7 +240,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
 <!-- CATEGORY NAV -->
 <div class="cat-nav">
   <div class="cat-nav-inner" id="catNav">
-    <button class="cat-btn active-all" data-cat="All" onclick="setCat(this)"><span class="cat-icon">📋</span> All <span class="cat-count" id="cnt-All">38</span></button>
+    <button class="cat-btn active-all" data-cat="All" onclick="setCat(this)"><span class="cat-icon">📋</span> All <span class="cat-count" id="cnt-All">41</span></button>
     <button class="cat-btn" data-cat="Math" onclick="setCat(this)"><span class="cat-icon">🔢</span> Math <span class="cat-count" id="cnt-Math"></span></button>
     <button class="cat-btn" data-cat="Essay" onclick="setCat(this)"><span class="cat-icon">✍️</span> Essay <span class="cat-count" id="cnt-Essay"></span></button>
     <button class="cat-btn" data-cat="Debate" onclick="setCat(this)"><span class="cat-icon">🎤</span> Debate <span class="cat-count" id="cnt-Debate"></span></button>
@@ -834,6 +834,44 @@ const contests = [
     "org": "University of Waterloo – CEMC",
     "url": "https://cemc.uwaterloo.ca/contests",
     "desc": "Annual programming competition for secondary school students; accessible to beginners and challenges experienced coders.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "USA-North America AI Olympiad (USA-NA-AIO)",
+    "cat": "Science",
+    "grades": [
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (Canadian citizens, permanent residents, or full-time students in Canada or the US; under 20 by Aug 30, 2027)",
+    "deadline": "Register by January 31, 2027; Round 1 exam February 19, 2027",
+    "deadlineSort": "2027-01-31",
+    "reward": "Recognition",
+    "rewardD": "Honor Roll awards in Round 1; top performers advance to Round 2 and the USAAIO camp. Team USA places are limited to US citizens, permanent residents and students at US schools",
+    "mode": "In-Person",
+    "org": "USA Artificial Intelligence Olympiad (USAAIO)",
+    "url": "https://www.usaaio.org/usa-na-aio/2027",
+    "desc": "Proctored AI and machine learning olympiad for K–12 students in the US and Canada, covering ML theory and Python/PyTorch coding. $50 registration fee, with waivers for hardship.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "USA Junior AI Olympiad (USA-J-AIO)",
+    "cat": "Science",
+    "grades": [
+      "4–6",
+      "7–9"
+    ],
+    "eli": "Yes (full-time students in grade 8 or below, under 16 by Aug 30, 2027; anywhere in the world)",
+    "deadline": "Register by April 30, 2027; exam May 7, 2027",
+    "deadlineSort": "2027-04-30",
+    "reward": "Recognition",
+    "rewardD": "Honor Roll awards (Honor Roll, High Honor Roll, Distinguished Honor Roll)",
+    "mode": "In-Person",
+    "org": "USA Artificial Intelligence Olympiad (USAAIO)",
+    "url": "https://www.usaaio.org/usa-j-aio/2027",
+    "desc": "Inaugural single-round AI olympiad for students in grade 8 or below: 40 multiple-choice problems in 60 minutes, taken on a computer with an onsite proctor.",
     "featured": false,
     "rev": true
   },

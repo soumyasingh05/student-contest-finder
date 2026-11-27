@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://studentcontestfinder.com/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://studentcontestfinder.com/science-competitions-canada/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -37,17 +37,17 @@
   </url>
   <url>
     <loc>https://studentcontestfinder.com/grades-4-6-contests-canada/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://studentcontestfinder.com/grades-7-9-contests-canada/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://studentcontestfinder.com/grades-10-12-contests-canada/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -243,6 +243,16 @@
   <url>
     <loc>https://studentcontestfinder.com/contest/learning-to-be-heard-global-public-speaking-challenge/</loc>
     <lastmod>2026-11-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studentcontestfinder.com/contest/usa-north-america-ai-olympiad-usa-na-aio/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://studentcontestfinder.com/contest/usa-junior-ai-olympiad-usa-j-aio/</loc>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
