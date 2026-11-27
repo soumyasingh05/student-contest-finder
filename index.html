@@ -240,7 +240,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
 <!-- CATEGORY NAV -->
 <div class="cat-nav">
   <div class="cat-nav-inner" id="catNav">
-    <button class="cat-btn active-all" data-cat="All" onclick="setCat(this)"><span class="cat-icon">📋</span> All <span class="cat-count" id="cnt-All">41</span></button>
+    <button class="cat-btn active-all" data-cat="All" onclick="setCat(this)"><span class="cat-icon">📋</span> All <span class="cat-count" id="cnt-All">49</span></button>
     <button class="cat-btn" data-cat="Math" onclick="setCat(this)"><span class="cat-icon">🔢</span> Math <span class="cat-count" id="cnt-Math"></span></button>
     <button class="cat-btn" data-cat="Essay" onclick="setCat(this)"><span class="cat-icon">✍️</span> Essay <span class="cat-count" id="cnt-Essay"></span></button>
     <button class="cat-btn" data-cat="Debate" onclick="setCat(this)"><span class="cat-icon">🎤</span> Debate <span class="cat-count" id="cnt-Debate"></span></button>
@@ -965,7 +965,7 @@ const contests = [
       "10–12"
     ],
     "eli": "Yes",
-    "deadline": "May 31, 2027",
+    "deadline": "May 2027 (expected; the 2026 deadline was May 31, 2026)",
     "deadlineSort": "2027-05-31",
     "reward": "Recognition",
     "rewardD": "Cash prizes for top essays; scholarships to John Locke summer programs; global recognition",
@@ -1117,6 +1117,168 @@ const contests = [
     "org": "Immerse Education (TED Summer School)",
     "url": "https://www.ted.immerse.education/public-speaking-challenge",
     "desc": "Free public speaking challenge for ages 14 to 18. Students submit a one-minute video, judged on the idea rather than production quality. Results are announced January 25, 2027.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "Queen's Commonwealth Writing Competition",
+    "cat": "Essay",
+    "grades": [
+      "4–6",
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (open to young writers in Commonwealth countries including Canada; must be under 18 on the deadline)",
+    "deadline": "2027 edition not yet announced (2026 entries closed April 30, 2026; it usually opens in March)",
+    "deadlineSort": "",
+    "closed": true,
+    "reward": "Recognition",
+    "rewardD": "Winners are invited to London for Winners Week and an award ceremony",
+    "mode": "Online",
+    "org": "Royal Commonwealth Society",
+    "url": "https://www.royalcwsociety.org/post/the-queens-commonwealth-writing-competition-2026",
+    "desc": "The world's oldest international youth writing competition, run since 1883. Renamed from the Queen's Commonwealth Essay Competition in 2026; entries can be essays, poetry or stories.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "Waterloo Chemistry Contests (Chem 13 News & Avogadro)",
+    "cat": "Science",
+    "grades": [
+      "10–12"
+    ],
+    "eli": "Yes (your teacher registers you; Grade 11 chemistry students write Avogadro, Grade 12 write Chem 13 News)",
+    "deadline": "Chem 13 News: register by April 23, 2027, exam May 6. Avogadro: register by April 30, 2027, exam May 13",
+    "deadlineSort": "2027-04-23",
+    "reward": "Certificate",
+    "rewardD": "Certificates of Distinction or Participation; Chem 13 News writers admitted to Waterloo's Faculty of Science are eligible for a $1,000 contest award based on participation",
+    "mode": "Online",
+    "org": "University of Waterloo – Centre for Advanced Science Education",
+    "url": "https://uwaterloo.ca/centre-advanced-science-education/science-contests/chemistry-high-school-exams",
+    "desc": "Online 75-minute, 40-question chemistry contests for Grade 11 (Avogadro) and Grade 12 (Chem 13 News) students, held in school each May. Cost is $8 per student.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "Imagine a Canada (NCTR)",
+    "cat": "Arts",
+    "grades": [
+      "1–3",
+      "4–6",
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (kindergarten to Grade 12 and CÉGEP students across Canada)",
+    "deadline": "2027 deadline not yet announced (the 2026 deadline was extended to February 14, 2026)",
+    "deadlineSort": "",
+    "closed": true,
+    "reward": "Recognition",
+    "rewardD": "Selected honourees are recognized in a booklet and at a national celebration; the project stream also offers micro-grants",
+    "mode": "Online",
+    "org": "National Centre for Truth and Reconciliation (NCTR)",
+    "url": "https://nctr.ca/education/educational-programs/imagine-a-canada/",
+    "desc": "National program asking students to envision a reconciled Canada through artwork, an essay, or a community reconciliation project.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "Legion National Youth Remembrance Contests",
+    "cat": "Arts",
+    "grades": [
+      "1–3",
+      "4–6",
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (poster: Grades K–12; literary: Grades 4–12; video: Grades 7–12; Canadian school system)",
+    "deadline": "Set by your local Legion Branch; video contest online entries due December 15, 2026 (per Legion Ontario Command)",
+    "deadlineSort": "",
+    "reward": "Cash",
+    "rewardD": "Cash prizes at branch, provincial and national levels",
+    "mode": "In-Person",
+    "org": "The Royal Canadian Legion / Legion National Foundation",
+    "url": "https://www.remembrancecontests.ca/",
+    "desc": "Annual Remembrance poster, essay, poem and video contests. Poster and literary entries start at your local Legion branch and advance to provincial and national levels.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "World Scholar's Cup (Canadian Rounds)",
+    "cat": "Debate",
+    "grades": [
+      "4–6",
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (teams of three; Canadian regional rounds in Montreal and Vancouver)",
+    "deadline": "2027 regional rounds: Montreal Feb 6–7, Vancouver Apr 3–4 (register through the World Scholar's Cup site)",
+    "deadlineSort": "2027-02-06",
+    "reward": "Recognition",
+    "rewardD": "Medals and trophies; top teams qualify for Global Rounds and the Tournament of Champions",
+    "mode": "In-Person",
+    "org": "World Scholar's Cup",
+    "url": "https://www.scholarscup.org/calendar/",
+    "desc": "International team academic competition with team debate, collaborative writing, a multi-subject challenge and a quiz bowl, built around an annual theme.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "Beaver Computing Challenge (CEMC)",
+    "cat": "Science",
+    "grades": [
+      "4–6",
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (Grades 5–10; your school registers you)",
+    "deadline": "2026 contest ran Nov 9–20, 2026 (closed). Next expected Nov 2027",
+    "deadlineSort": "",
+    "closed": true,
+    "reward": "Certificate",
+    "rewardD": "Certificates and school results; no programming experience needed",
+    "mode": "Online",
+    "org": "University of Waterloo – CEMC",
+    "url": "https://cemc.uwaterloo.ca/contests/bcc",
+    "desc": "Online multiple-choice computer science contest for Grades 5–10 that introduces computing concepts to students with little or no experience.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "CEMC Canadian Team Mathematics Contest (CTMC)",
+    "cat": "Math",
+    "grades": [
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (Grades 9–12; teams of six; your school registers)",
+    "deadline": "In-school event April 14, 2027 or later (order by April 12, 2027); the UWaterloo lottery closed Nov 19, 2026",
+    "deadlineSort": "2027-04-12",
+    "reward": "Recognition",
+    "rewardD": "Awards for top teams (see the CEMC site for details)",
+    "mode": "In-Person",
+    "org": "University of Waterloo – CEMC",
+    "url": "https://cemc.uwaterloo.ca/contests/ctmc",
+    "desc": "Team math contest where students work individually and together; schools can host it themselves or be selected to take part at the University of Waterloo. $50 per contest, any number of teams.",
+    "featured": false,
+    "rev": true
+  },
+  {
+    "name": "Canadian National Brain Bee",
+    "cat": "Science",
+    "grades": [
+      "7–9",
+      "10–12"
+    ],
+    "eli": "Yes (Grades 9–12; you qualify by winning a regional brain bee in Canada)",
+    "deadline": "2027 dates not yet announced (regional brain bees usually run late winter to spring)",
+    "deadlineSort": "",
+    "closed": true,
+    "reward": "Recognition",
+    "rewardD": "Regional winners advance to the Canadian National; the national champion goes on to the International Brain Bee",
+    "mode": "Both",
+    "org": "Brain Bee Canada",
+    "url": "https://brainbee.ca",
+    "desc": "Neuroscience competition for high school students: regional brain bees lead to a Canadian National, then the International Brain Bee.",
     "featured": false,
     "rev": true
   }
