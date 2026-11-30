@@ -8,3 +8,4 @@ h1{font:600 clamp(1.7rem,4vw,2.3rem)/1.2 Fraunces,serif;color:#0D1B40;margin-bot
 .btn{display:inline-block;background:#D6001C;color:#fff!important;padding:.6rem 1.1rem;border-radius:7px;text-decoration:none;font-weight:600}
 footer{background:#0D1B40;color:rgba(255,255,255,.75);padding:2rem 1.25rem;font-size:14px}.fi{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2rem}.fi div{display:flex;flex-direction:column;gap:.35rem}.fi h4{color:#fff;font-size:13px}.fi a{color:rgba(255,255,255,.75);text-decoration:none}.fi a:hover{color:#fff}.fi p{width:100%;font-size:12.5px}
 @media(max-width:560px){.facts{grid-template-columns:1fr}}
+.soon{background:#fff;border:1px solid #E4E7EE;border-left:4px solid #D6001C;border-radius:8px;padding:.7rem 1rem;margin:.75rem 0;font-size:15px}main ul{margin:.5rem 0 .5rem 1.25rem}main li{margin:.3rem 0}
