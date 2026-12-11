@@ -14,7 +14,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Student Contest Finder — Canada | Math, Essay, Debate, Science & Arts Contests</title>
-<meta name="description" content="Free directory of 38+ verified student contests open to Canadian students, Grade 1–12. Browse Math, Essay, Debate, Science, and Arts competitions — national and worldwide, with deadlines, prizes, and eligibility.">
+<meta name="description" content="Free directory of 50+ verified student contests open to Canadian students, Grade 1–12. Browse Math, Essay, Debate, Science, and Arts competitions — national and worldwide, with deadlines, prizes, and eligibility.">
 <meta name="keywords" content="canadian student contests, math contests canada, essay competitions canada, science fair canada, debate competitions canada, art contests for students, student scholarships canada, youth competitions canada">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://studentcontestfinder.com/">
@@ -23,12 +23,12 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://studentcontestfinder.com/">
 <meta property="og:title" content="Student Contest Finder — Canada">
-<meta property="og:description" content="Free directory of 38+ verified student contests open to Canadian students, Grade 1–12. Math, Essay, Debate, Science & Arts — national and worldwide.">
+<meta property="og:description" content="Free directory of 50+ verified student contests open to Canadian students, Grade 1–12. Math, Essay, Debate, Science & Arts — national and worldwide.">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Student Contest Finder — Canada">
-<meta name="twitter:description" content="Free directory of 38+ verified student contests open to Canadian students, Grade 1–12.">
+<meta name="twitter:description" content="Free directory of 50+ verified student contests open to Canadian students, Grade 1–12.">
 
 <!-- Structured Data for Google -->
 <script type="application/ld+json">
@@ -227,9 +227,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
   <div class="hero-inner">
     <div class="hero-eyebrow"><span class="hero-flag">🇨🇦</span> Canada's Free Contest Directory</div>
     <h1>Find the right <em>competition</em> for your student.</h1>
-    <p class="hero-sub">Browse 38 verified contests across Math, Science, Essay, Debate, and Arts — from national Canadian programs to worldwide competitions open to Canadian students, Grade 1 to 12.</p>
+    <p class="hero-sub">Browse <span id="heroSubCount">56</span> verified contests across Math, Science, Essay, Debate, and Arts — from national Canadian programs to worldwide competitions open to Canadian students, Grade 1 to 12.</p>
     <div class="hero-stats">
-      <div class="hero-stat"><span class="hero-stat-num" id="heroTotal">38</span><span class="hero-stat-label">Total Contests</span></div>
+      <div class="hero-stat"><span class="hero-stat-num" id="heroTotal">56</span><span class="hero-stat-label">Total Contests</span></div>
       <div class="hero-stat"><span class="hero-stat-num" id="heroUpcoming">—</span><span class="hero-stat-label">Upcoming</span></div>
       <div class="hero-stat"><span class="hero-stat-num">5</span><span class="hero-stat-label">Categories</span></div>
       <div class="hero-stat"><span class="hero-stat-num">K–12</span><span class="hero-stat-label">Grade Range</span></div>
@@ -286,7 +286,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
       <option value="featured">Sort: Featured first</option>
     </select>
     <div class="filter-spacer"></div>
-    <div class="results-count-inline">Showing <strong id="resultCount">38</strong> contests</div>
+    <div class="results-count-inline">Showing <strong id="resultCount">56</strong> contests</div>
   </div>
 </div>
 
@@ -1546,6 +1546,8 @@ function renderCards(list) {
 // Init
 updateCounts(contests);
 document.getElementById('heroUpcoming').textContent = contests.filter(isUpcoming).length;
+document.getElementById('heroTotal').textContent = contests.length;
+document.getElementById('heroSubCount').textContent = contests.length;
 applyFilters();
 </script>
 </body>
