@@ -300,7 +300,20 @@
     "officialUrl": "https://cms.math.ca/competitions/clmc/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/canada-lynx-mathematical-competition-clmc/",
     "metaDescription": "Canada Lynx Mathematical Competition (CLMC) by Canadian Mathematical Society. Deadline: 2026 contest held Oct 1, 2026 (closed). Next expected fall 2027. Grades 7–9, 10–12. Open to all K–12 students but designed for Grades 7–12; based on Grades 7–11 curriculum. Serves as a warm-up for the COMC in Oct",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Canada Lynx Mathematical Competition (CLMC)?",
+        "answer": "Open to all K–12 students in Canada, though it is designed for Grades 7–12 and based on the Grades 7–11 curriculum."
+      },
+      {
+        "question": "When is the CLMC held?",
+        "answer": "The 2026 contest was held on October 1, 2026 (closed). The next cycle is expected in fall 2027."
+      },
+      {
+        "question": "What is the benefit of writing the CLMC?",
+        "answer": "It serves as a warm-up for the COMC in October; participants earn certificates and recognition, and perfect scorers are invited to write the COMC free of charge."
+      }
+    ]
   },
   {
     "slug": "canada-wide-science-fair-cwsf",
@@ -322,7 +335,20 @@
     "officialUrl": "https://cwsf-espc.ca",
     "canonicalUrl": "https://studentcontestfinder.com/contest/canada-wide-science-fair-cwsf/",
     "metaDescription": "Canada-Wide Science Fair (CWSF) by Youth Science Canada. Deadline: May 2027 (regional fairs precede). Grades 7–9, 10–12. Canada's largest youth STEM event for Grades 7–12; students qualify through regional fairs, then compete nationally for major scholarships.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Canada-Wide Science Fair (CWSF)?",
+        "answer": "Canadian students in Grades 7–12 who qualify by winning at a regional science fair affiliated with Youth Science Canada."
+      },
+      {
+        "question": "When is the CWSF held?",
+        "answer": "The national fair takes place in May 2027, with regional qualifying fairs held earlier in the spring."
+      },
+      {
+        "question": "What can students win at CWSF?",
+        "answer": "Over $1.3 million in scholarships and awards, plus top projects are selected to represent Canada at international fairs like Regeneron ISEF and EUCYS."
+      }
+    ]
   },
   {
     "slug": "canada-youth-visual-art-contest-cyvac",
@@ -390,7 +416,20 @@
     "officialUrl": "https://cemc.uwaterloo.ca/contests",
     "canonicalUrl": "https://studentcontestfinder.com/contest/canadian-computing-competition-ccc/",
     "metaDescription": "Canadian Computing Competition (CCC) by University of Waterloo – CEMC. Deadline: February 17, 2027 (your school registers earlier). Grades 7–9, 10–12. Annual programming competition for secondary school students; accessible to beginners and challenges experienced coders.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Canadian Computing Competition (CCC)?",
+        "answer": "Secondary school students (Grades 7–12) registered through their school; there are both Junior and Senior divisions to suit beginners and experienced coders."
+      },
+      {
+        "question": "When is the 2027 CCC?",
+        "answer": "The contest is scheduled for February 17, 2027. Your school must register students ahead of the contest date."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Certificates and recognition; top performers in the Senior division may qualify for the Canadian Computing Olympiad (CCO)."
+      }
+    ]
   },
   {
     "slug": "canadian-mathematical-olympiad-cmo",
@@ -411,7 +450,20 @@
     "officialUrl": "https://cms.math.ca/competitions/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/canadian-mathematical-olympiad-cmo/",
     "metaDescription": "Canadian Mathematical Olympiad (CMO) by Canadian Mathematical Society. Deadline: March 2027 (by invitation after the COMC). Grades 10–12. Canada's premier proof-based math competition, by invitation from COMC results. Selects team for the International Mathematical Olympiad.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Canadian Mathematical Olympiad (CMO)?",
+        "answer": "Entry is by invitation only for Grades 10–12 students, based on top performance in the Canadian Open Mathematics Challenge (COMC)."
+      },
+      {
+        "question": "When is the CMO held?",
+        "answer": "The CMO takes place in March 2027 following the fall COMC."
+      },
+      {
+        "question": "What is the purpose of the CMO?",
+        "answer": "It is Canada's premier proof-based math competition and serves as the pathway to select Team Canada for the International Mathematical Olympiad (IMO)."
+      }
+    ]
   },
   {
     "slug": "canadian-national-brain-bee",
@@ -433,7 +485,20 @@
     "officialUrl": "https://brainbee.ca",
     "canonicalUrl": "https://studentcontestfinder.com/contest/canadian-national-brain-bee/",
     "metaDescription": "Canadian National Brain Bee by Brain Bee Canada. Deadline: 2027 dates not yet announced (regional brain bees usually run late winter to spring). Grades 7–9, 10–12. Neuroscience competition for high school students: regional brain bees lead to a Canadian National, then the International Brain Bee.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Canadian National Brain Bee?",
+        "answer": "Canadian students in Grades 9–12. You must first qualify by winning a regional brain bee in Canada."
+      },
+      {
+        "question": "When are the 2027 competitions?",
+        "answer": "Official 2027 dates have not yet been announced. Regional brain bees typically run from late winter through spring."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Regional winners advance to the Canadian National Brain Bee, and the national champion goes on to compete in the International Brain Bee."
+      }
+    ]
   },
   {
     "slug": "canadian-open-mathematics-challenge-comc",
@@ -454,7 +519,20 @@
     "officialUrl": "https://cms.math.ca/competitions/comc/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/canadian-open-mathematics-challenge-comc/",
     "metaDescription": "Canadian Open Mathematics Challenge (COMC) by Canadian Mathematical Society. Deadline: 2026 contest held Oct 29, 2026 (closed). Next expected fall 2027. Grades 10–12. Canada's most prestigious high school math contest. Top scorers advance to the Canadian Math Olympiad and can represent Canada intern",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Canadian Open Mathematics Challenge (COMC)?",
+        "answer": "Open to students in Grades 4–12, though it is recommended for Grades 8–12."
+      },
+      {
+        "question": "When is the next COMC?",
+        "answer": "The 2026 contest was held on October 29, 2026 (closed). The next cycle is expected in fall 2027."
+      },
+      {
+        "question": "What can top scorers earn?",
+        "answer": "The top ~100–120 scorers are invited to the Canadian Mathematical Olympiad (CMO) or Junior Olympiad, with university scholarship opportunities available."
+      }
+    ]
   },
   {
     "slug": "cemc-canadian-senior-and-intermediate-math-contests",
@@ -476,7 +554,20 @@
     "officialUrl": "https://cemc.uwaterloo.ca/contests/csimc",
     "canonicalUrl": "https://studentcontestfinder.com/contest/cemc-canadian-senior-and-intermediate-math-contests/",
     "metaDescription": "CEMC Canadian Senior & Intermediate Math Contests by University of Waterloo – CEMC. Deadline: Contest Nov 18, 2026 (school orders close earlier; ask your teacher). Grades 7–9, 10–12. Concurrent contests for Grades 9–12; strong performance supports UWaterloo math admissions.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the CEMC Senior & Intermediate Math Contests?",
+        "answer": "Students in Grades 9–12 in Canada (Intermediate for Grades 9–10, Senior for Grades 11–12), written through a registered school."
+      },
+      {
+        "question": "When is the next contest?",
+        "answer": "The 2026 contest was held on November 18, 2026 (closed). The next cycle is expected in November 2027."
+      },
+      {
+        "question": "Why do students write these contests?",
+        "answer": "Strong performance is recognized by the University of Waterloo and considered for Faculty of Mathematics admission scholarships."
+      }
+    ]
   },
   {
     "slug": "cemc-canadian-team-mathematics-contest-ctmc",
@@ -498,7 +589,20 @@
     "officialUrl": "https://cemc.uwaterloo.ca/contests/ctmc",
     "canonicalUrl": "https://studentcontestfinder.com/contest/cemc-canadian-team-mathematics-contest-ctmc/",
     "metaDescription": "CEMC Canadian Team Mathematics Contest (CTMC) by University of Waterloo – CEMC. Deadline: In-school event April 14, 2027 or later (order by April 12, 2027); the UWaterloo lottery closed Nov 19, 2026. Grades 7–9, 10–12. Team math contest where students work individually and together; schools can host it themselves or be selected to take part at the University of Waterloo. $50 per contest, any number of teams.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the CEMC Canadian Team Mathematics Contest (CTMC)?",
+        "answer": "Canadian students in Grades 9–12 competing in teams of six. Your school must register the team ($50 per contest, any number of teams)."
+      },
+      {
+        "question": "When is the 2027 CTMC?",
+        "answer": "Schools can host the in-school event on April 14, 2027 or later (order by April 12, 2027). The lottery for the in-person UWaterloo event closed November 19, 2026."
+      },
+      {
+        "question": "How is the contest structured?",
+        "answer": "Students solve math problems both individually and collaboratively as a team, with awards for top-performing teams."
+      }
+    ]
   },
   {
     "slug": "cemc-euclid-contest",
@@ -519,7 +623,20 @@
     "officialUrl": "https://cemc.uwaterloo.ca/contests/euclid.html",
     "canonicalUrl": "https://studentcontestfinder.com/contest/cemc-euclid-contest/",
     "metaDescription": "CEMC Euclid Contest by University of Waterloo – CEMC. Deadline: April 6, 2027 (your school registers earlier). Grades 10–12. Challenging senior-level math contest for Grade 12 with short-answer and full-solution questions.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the CEMC Euclid Contest?",
+        "answer": "Designed primarily for Grade 12 students in Canada (and motivated Grade 11s), written in person through a registered school."
+      },
+      {
+        "question": "When is the 2027 Euclid Contest?",
+        "answer": "April 6, 2027. Your school needs to order and register students before this date."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Strong performance is strongly considered for University of Waterloo Faculty of Mathematics entrance scholarships."
+      }
+    ]
   },
   {
     "slug": "cemc-fryer-galois-and-hypatia-contests",
@@ -541,7 +658,20 @@
     "officialUrl": "https://cemc.uwaterloo.ca/contests",
     "canonicalUrl": "https://studentcontestfinder.com/contest/cemc-fryer-galois-and-hypatia-contests/",
     "metaDescription": "CEMC Fryer, Galois & Hypatia Contests by University of Waterloo – CEMC. Deadline: April 7, 2027 (your school registers earlier). Grades 7–9, 10–12. Full-solution contests for Grades 9–11 that develop problem-solving and mathematical communication skills.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Fryer, Galois & Hypatia Contests?",
+        "answer": "Canadian students in Grades 9–11 (Fryer for Grade 9, Galois for Grade 10, Hypatia for Grade 11), registered through their school."
+      },
+      {
+        "question": "When are the 2027 contests?",
+        "answer": "April 7, 2027. Ask your math teacher early, as schools register ahead of the contest date."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Certificates and national recognition from the University of Waterloo's CEMC for strong problem-solving and written mathematical communication."
+      }
+    ]
   },
   {
     "slug": "cemc-gauss-contests",
