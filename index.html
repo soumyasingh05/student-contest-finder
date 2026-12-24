@@ -264,7 +264,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
 <!-- CATEGORY NAV -->
 <div class="cat-nav">
   <div class="cat-nav-inner" id="catNav">
-    <button class="cat-btn active-all" data-cat="All" onclick="setCat(this)"><span class="cat-icon">📋</span> All <span class="cat-count" id="cnt-All">46</span></button>
+    <button class="cat-btn active-all" data-cat="All" onclick="setCat(this)"><span class="cat-icon">📋</span> All <span class="cat-count" id="cnt-All">56</span></button>
     <button class="cat-btn" data-cat="Math" onclick="setCat(this)"><span class="cat-icon">🔢</span> Math <span class="cat-count" id="cnt-Math"></span></button>
     <button class="cat-btn" data-cat="Essay" onclick="setCat(this)"><span class="cat-icon">✍️</span> Essay <span class="cat-count" id="cnt-Essay"></span></button>
     <button class="cat-btn" data-cat="Debate" onclick="setCat(this)"><span class="cat-icon">🎤</span> Debate <span class="cat-count" id="cnt-Debate"></span></button>
@@ -310,7 +310,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
       <option value="featured">Sort: Featured first</option>
     </select>
     <div class="filter-spacer"></div>
-    <div class="results-count-inline">Showing <strong id="resultCount">46</strong> contests</div>
+    <div class="results-count-inline">Showing <strong id="resultCount">56</strong> contests</div>
   </div>
 </div>
 
@@ -1302,7 +1302,7 @@ function toggleUpcoming() {
 
 function isUpcoming(c) {
   if (c.closed) return false;
-  if (!c.deadlineSort) return true;
+  if (!c.deadlineSort) return false;
   return new Date(c.deadlineSort + "T23:59:59") >= TODAY;
 }
 
