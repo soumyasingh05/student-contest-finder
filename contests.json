@@ -9,7 +9,7 @@
     "gradeBuckets": [
       "grades-10-12-contests-canada"
     ],
-    "deadlineDate": "2026-11-13",
+    "deadlineDate": "",
     "deadlineText": "2026 contests held Nov 5 and Nov 13, 2026 (closed). Next expected Nov 2027",
     "eligibility": "Yes (via registered school or competition site)",
     "prize": "Certificate: Certificates; qualifying scorers can advance to AIME and further competitions",
@@ -256,7 +256,7 @@
       "grades-4-6-contests-canada",
       "grades-7-9-contests-canada"
     ],
-    "deadlineDate": "2026-11-19",
+    "deadlineDate": "",
     "deadlineText": "2026 registration closed Nov 12, 2026 (contest Nov 19, 2026; results released Dec 2026). Next expected fall 2027",
     "eligibility": "Yes (Grade 8 or under; official status requires supervised proctoring)",
     "prize": "Certificate: Award and quartile certificates plus national recognition for official participants",
@@ -467,7 +467,7 @@
       "grades-7-9-contests-canada",
       "grades-10-12-contests-canada"
     ],
-    "deadlineDate": "2026-11-18",
+    "deadlineDate": "",
     "deadlineText": "Contest Nov 18, 2026 (school orders close earlier; ask your teacher)",
     "eligibility": "Yes",
     "prize": "Scholarship: Top performers considered for UWaterloo math admission scholarships",
@@ -1162,7 +1162,7 @@
       "grades-7-9-contests-canada",
       "grades-10-12-contests-canada"
     ],
-    "deadlineDate": "2026-11-20",
+    "deadlineDate": "",
     "deadlineText": "November 20, 2026",
     "eligibility": "Yes",
     "prize": "Cash: $300 (1st), $200 (2nd), $100 (3rd) for poetry and short story divisions",
