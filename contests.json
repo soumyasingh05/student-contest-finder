@@ -1073,7 +1073,20 @@
     "officialUrl": "https://iamasf.org/2026-international-youth-art-contest/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/international-youth-art-contest/",
     "metaDescription": "International Youth Art Contest by International Art Museum of America. Deadline: Varies (check website). Grades 1–3, 4–6, 7–9, 10–12. Global youth art competition and exhibition open to young artists worldwide, across painting, drawing, and digital art categories.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the International Youth Art Contest?",
+        "answer": "Young artists worldwide (Grades 1–12, including Canada) working in painting, drawing, or digital art."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "Dates vary by cycle. Check the official International Art Museum of America website for the next submission window."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Jury review by professional artists and exhibition opportunities at the International Art Museum of America in San Francisco."
+      }
+    ]
   },
   {
     "slug": "james-bartleman-indigenous-youth-creative-writing-awards",
@@ -1096,7 +1109,20 @@
     "officialUrl": "https://ltgov.on.ca",
     "canonicalUrl": "https://studentcontestfinder.com/contest/james-bartleman-indigenous-youth-creative-writing-awards/",
     "metaDescription": "James Bartleman Indigenous Youth Creative Writing Awards by Office of the Lieutenant Governor of Ontario. Deadline: May 31, 2027. Grades 1–3, 4–6, 7–9. Recognizes outstanding Indigenous youth writers in Ontario aged up to 18; accepts poems, stories, essays, comics, or hybrid pieces.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the James Bartleman Indigenous Youth Creative Writing Awards?",
+        "answer": "Indigenous youth living in Ontario aged 18 and under (two age categories: under 12 and 13–18)."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "May 31, 2027."
+      },
+      {
+        "question": "What types of writing are accepted and what can students win?",
+        "answer": "Poems, stories, essays, comics, or hybrid pieces are accepted. Winners receive a large cash prize."
+      }
+    ]
   },
   {
     "slug": "jessamy-stursberg-poetry-prize-for-canadian-youth",
@@ -1118,7 +1144,20 @@
     "officialUrl": "https://poets.ca",
     "canonicalUrl": "https://studentcontestfinder.com/contest/jessamy-stursberg-poetry-prize-for-canadian-youth/",
     "metaDescription": "Jessamy Stursberg Poetry Prize for Canadian Youth by League of Canadian Poets. Deadline: April 2027. Grades 7–9, 10–12. Annual poetry contest for Grades 7–12 Canadian students; one poem submission per student.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Jessamy Stursberg Poetry Prize?",
+        "answer": "Canadian students in Grades 7–12. Each student may submit one poem."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "April 2027. Check the League of Canadian Poets website for the exact closing date."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Cash prizes for top-ranked poems; exact award amounts are listed on the League of Canadian Poets website."
+      }
+    ]
   },
   {
     "slug": "john-locke-institute-global-essay-prize",
@@ -1177,7 +1216,20 @@
     "officialUrl": "https://mathkangaroo.ca/en",
     "canonicalUrl": "https://studentcontestfinder.com/contest/kangaroo-math-contest/",
     "metaDescription": "Kangaroo Math Contest by Math Kangaroo Canada. Deadline: March 2027. Grades 1–3, 4–6, 7–9, 10–12. International multiple-choice math contest with 5 grade levels from Grades 1–12, held annually worldwide including Canada.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Kangaroo Math Contest?",
+        "answer": "Students in Grades 1–12 across Canada, grouped into 5 grade levels."
+      },
+      {
+        "question": "When is the contest held?",
+        "answer": "March 2027. Check Math Kangaroo Canada for exact registration deadlines and contest dates."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Certificates and prizes for top performers in each grade level."
+      }
+    ]
   },
   {
     "slug": "kids-write-4-kids",
@@ -1199,7 +1251,20 @@
     "officialUrl": "https://kidswrite4kids.com",
     "canonicalUrl": "https://studentcontestfinder.com/contest/kids-write-4-kids/",
     "metaDescription": "Kids Write 4 Kids by The Ripple Foundation. Deadline: March 31, 2027. Grades 4–6, 7–9. Annual writing contest for Grades 4–8; winning stories are published and proceeds support charitable causes.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter Kids Write 4 Kids?",
+        "answer": "Canadian students in Grades 4–8 (Grades 4–6 and 7–9)."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "March 31, 2027."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Winning stories are published in a book, with author recognition and proceeds supporting charitable causes."
+      }
+    ]
   },
   {
     "slug": "learning-to-be-heard-global-public-speaking-challenge",
@@ -1293,7 +1358,20 @@
     "officialUrl": "https://letstalkscience.ca/events/lets-talk-science-challenge",
     "canonicalUrl": "https://studentcontestfinder.com/contest/lets-talk-science-challenge/",
     "metaDescription": "Let's Talk Science Challenge by Let's Talk Science. Deadline: Spring 2027 (March–May). Grades 4–6, 7–9. Free team-based STEM competition for Grades 6–8; includes a quiz and engineering challenge held across Canada and online.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Let's Talk Science Challenge?",
+        "answer": "Teams of Canadian students in Grades 6–8 (Grades 4–6 and 7–9). The competition is free to enter."
+      },
+      {
+        "question": "When is the challenge held?",
+        "answer": "Spring 2027 (between March and May), held both in person across Canada and online."
+      },
+      {
+        "question": "What is the format and what can teams win?",
+        "answer": "It includes a STEM quiz and an engineering challenge, with recognition and prizes for top-performing teams."
+      }
+    ]
   },
   {
     "slug": "lions-international-peace-poster-contest",
@@ -1351,7 +1429,20 @@
     "officialUrl": "https://www.ontario.ca/page/kids-fish-art-contest",
     "canonicalUrl": "https://studentcontestfinder.com/contest/ontario-kids-fish-art-contest/",
     "metaDescription": "Ontario Kids' Fish Art Contest by Government of Ontario – Fish and Wildlife Program. Deadline: January 2, 2027 (entries must be postmarked by this date). Grades 4–6, 7–9, 10–12. Draw or paint a walleye or northern pike in its natural habitat. Artwork must be hand-made and mailed in with a parent- or guardian-signed entry form.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Ontario Kids' Fish Art Contest?",
+        "answer": "Ontario residents in Grades 4–12, including homeschooled students."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "January 2, 2027 (entries must be postmarked by this date)."
+      },
+      {
+        "question": "What do students submit and how is it judged?",
+        "answer": "Hand-made artwork of a walleye or northern pike in its natural habitat, mailed with a signed entry form. Judging is 75% judges' scores and 25% public online vote, with one winner per grade group (4–6, 7–9, 10–12)."
+      }
+    ]
   },
   {
     "slug": "ontario-student-debating-union-osdu-provincial-championship",
@@ -1373,7 +1464,20 @@
     "officialUrl": "https://osdu.ca",
     "canonicalUrl": "https://studentcontestfinder.com/contest/ontario-student-debating-union-osdu-provincial-championship/",
     "metaDescription": "Ontario Student Debating Union (OSDU) Provincial Championship by Ontario Student Debating Union. Deadline: Spring 2027. Grades 7–9, 10–12. Annual Ontario provincial debate championship; pathway to national CSDF events and Team Canada selection.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the OSDU Provincial Championship?",
+        "answer": "Ontario students in Grades 7–12 who participate through OSDU member schools and qualifying events."
+      },
+      {
+        "question": "When is the 2027 championship?",
+        "answer": "Spring 2027. Check the OSDU website for tournament dates and qualification details."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "The provincial title and a pathway to national CSDF championships and Team Canada selection."
+      }
+    ]
   },
   {
     "slug": "optimist-international-essay-contest",
@@ -1431,7 +1535,20 @@
     "officialUrl": "https://polarexpressions.ca",
     "canonicalUrl": "https://studentcontestfinder.com/contest/polar-expressions-publishing-student-contests/",
     "metaDescription": "Polar Expressions Publishing Student Contests by Polar Expressions Publishing. Deadline: November 20, 2026. Grades 4–6, 7–9, 10–12. Canadian writing contests in short story and poetry for Grades 4–12 students; multiple contests per year.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter Polar Expressions Publishing Student Contests?",
+        "answer": "Canadian students in Grades 4–12 submitting short stories or poetry."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "The fall 2026 contest closed on November 20, 2026. Polar Expressions runs multiple seasonal contests each year—check their website for the next round."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Cash prizes of $300 (1st), $200 (2nd), and $100 (3rd) for poetry and short story divisions."
+      }
+    ]
   },
   {
     "slug": "queens-commonwealth-writing-competition",
@@ -1454,7 +1571,20 @@
     "officialUrl": "https://www.royalcwsociety.org/post/the-queens-commonwealth-writing-competition-2026",
     "canonicalUrl": "https://studentcontestfinder.com/contest/queens-commonwealth-writing-competition/",
     "metaDescription": "Queen's Commonwealth Writing Competition by Royal Commonwealth Society. Deadline: 2027 edition not yet announced (2026 entries closed April 30, 2026; it usually opens in March). Grades 4–6, 7–9, 10–12. The world's oldest international youth writing competition, run since 1883. Renamed from the Queen's Commonwealth Essay Competition in 2026; entries can be essays, poetry or stories.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Queen's Commonwealth Writing Competition?",
+        "answer": "Young writers under age 18 in Commonwealth countries, including Canada (Grades 4–12)."
+      },
+      {
+        "question": "When is the 2027 deadline?",
+        "answer": "Official 2027 dates have not yet been announced; the 2026 competition closed April 30, 2026 and typically opens in March."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Winners are invited to London for Winners Week and an award ceremony."
+      }
+    ]
   },
   {
     "slug": "regeneron-isef-via-youth-science-canada",
