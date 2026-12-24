@@ -283,6 +283,25 @@ function main() {
     fs.writeFileSync(outFile, renderContestPage(contest, contests), 'utf8');
     builtCount += 1;
   }
+// --- Count reconciliation check ---
+  const today = new Date().toISOString().slice(0, 10);
+  const byCategory = {};
+  let totalUpcoming = 0;
+
+  for (const c of contests) {
+    const isUpcoming = Boolean(c.deadlineDate && c.deadlineDate >= today);
+    const cat = c.category || 'Uncategorized';
+    if (!byCategory[cat]) byCategory[cat] = { total: 0, upcoming: 0 };
+    byCategory[cat].total += 1;
+    if (isUpcoming) {
+      byCategory[cat].upcoming += 1;
+      totalUpcoming += 1;
+    }
+  }
+
+  console.log(`=== Contest Counts (as of ${today}) ===`);
+  console.log(`Total: ${contests.length} | Upcoming: ${totalUpcoming}`);
+  console.table(byCategory);
 
   console.log(`Built ${builtCount} contest pages from contests.json`);
 }
