@@ -1605,7 +1605,20 @@
     "officialUrl": "https://youthscience.ca/science-fairs/team-canada/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/regeneron-isef-via-youth-science-canada/",
     "metaDescription": "Regeneron ISEF (via Youth Science Canada) by Society for Science / Youth Science Canada. Deadline: May 2027. Grades 10–12. World's largest high school science fair; Canadians qualify through CWSF to represent Canada as Team Canada-ISEF.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can qualify for Regeneron ISEF from Canada?",
+        "answer": "Canadian students in Grades 10–12 who qualify through the Canada-Wide Science Fair (CWSF) to represent Canada as part of Team Canada-ISEF."
+      },
+      {
+        "question": "When is Regeneron ISEF held?",
+        "answer": "May 2027, following the regional science fairs and CWSF selection process."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "International recognition and awards totaling up to tens of thousands of USD at the world's largest high school science fair."
+      }
+    ]
   },
   {
     "slug": "scholastic-art-and-writing-awards",
@@ -1627,7 +1640,20 @@
     "officialUrl": "https://www.artandwriting.org/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/scholastic-art-and-writing-awards/",
     "metaDescription": "Scholastic Art & Writing Awards by Scholastic Inc.. Deadline: Regional deadlines Dec 1, 2026 to early Jan 2027 (varies by region). Grades 7–9, 10–12. One of the longest-running U.S. writing and art awards, explicitly open to Grades 7–12 students in the U.S. and Canada, across 28 categories.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Scholastic Art & Writing Awards?",
+        "answer": "Students in Grades 7–12 (age 13+) across 28 art and writing categories, open to Canada excluding Quebec."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "Regional deadlines run from December 1, 2026 to early January 2027, depending on your region."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Gold Key, Silver Key, and Honorable Mention awards regionally, with national medalists eligible for scholarships."
+      }
+    ]
   },
   {
     "slug": "science-without-borders-challenge",
@@ -1650,7 +1676,20 @@
     "officialUrl": "https://www.livingoceansfoundation.org/education/science-without-borders-challenge/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/science-without-borders-challenge/",
     "metaDescription": "Science Without Borders Challenge by Khaled bin Sultan Living Oceans Foundation. Deadline: March 1, 2027 (11:59 pm Eastern). Grades 4–6, 7–9, 10–12. Free international art contest on ocean conservation. The 2027 theme is Navigate with Care. Entries must be original, hand-made two-dimensional artwork.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Science Without Borders Challenge?",
+        "answer": "Primary and secondary students aged 11–19 worldwide (Grades 4–12), free to enter. A teacher or art instructor must vouch for your entry."
+      },
+      {
+        "question": "When is the 2027 deadline?",
+        "answer": "March 1, 2027 at 11:59 pm Eastern."
+      },
+      {
+        "question": "What is the 2027 theme and what can students win?",
+        "answer": "The 2027 theme is \"Navigate with Care\" and requires original, hand-made 2D artwork on ocean conservation. Scholarships are $500 (1st), $350 (2nd), and $200 (3rd), plus a $50 People's Choice award in each age group."
+      }
+    ]
   },
   {
     "slug": "sony-world-photography-awards-youth-competition",
@@ -1672,7 +1711,20 @@
     "officialUrl": "https://www.worldphoto.org/youth",
     "canonicalUrl": "https://studentcontestfinder.com/contest/sony-world-photography-awards-youth-competition/",
     "metaDescription": "Sony World Photography Awards: Youth Competition by World Photography Organisation. Deadline: January 5, 2027 (4:00 pm GMT). Grades 7–9, 10–12. Free international photography competition for young photographers. Enter up to three images taken in 2026.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Sony World Photography Awards Youth Competition?",
+        "answer": "Photographers aged 19 or under on January 5, 2027 from anywhere in the world (Grades 7–12), free to enter. You may submit up to three images taken in 2026."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "January 5, 2027 at 4:00 pm GMT."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Up to 10 photographers are shortlisted, and the overall winner receives the Youth Competition Winner title and Sony digital imaging equipment."
+      }
+    ]
   },
   {
     "slug": "speech-and-debate-canada-national-persuasive-speaking",
@@ -1694,7 +1746,20 @@
     "officialUrl": "https://www.speechanddebatecanada.com",
     "canonicalUrl": "https://studentcontestfinder.com/contest/speech-and-debate-canada-national-persuasive-speaking/",
     "metaDescription": "Speech and Debate Canada – National Persuasive Speaking by Speech and Debate Canada Foundation. Deadline: January 2027 (submission). Grades 7–9, 10–12. Annual persuasive speaking competition for Canadian students in Grades 6–12; Junior and Senior categories in English and French.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Speech and Debate Canada National Persuasive Speaking contest?",
+        "answer": "Canadian students in Grades 6–12 competing in Junior or Senior categories in either English or French."
+      },
+      {
+        "question": "When is the submission deadline?",
+        "answer": "January 2027 (online submission). Check Speech and Debate Canada for the exact closing date."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "$500 per winning category, with half donated to a Canadian charity of the winner's choice."
+      }
+    ]
   },
   {
     "slug": "usa-junior-ai-olympiad-usa-j-aio",
@@ -1716,7 +1781,20 @@
     "officialUrl": "https://www.usaaio.org/usa-j-aio/2027",
     "canonicalUrl": "https://studentcontestfinder.com/contest/usa-junior-ai-olympiad-usa-j-aio/",
     "metaDescription": "USA Junior AI Olympiad (USA-J-AIO) by USA Artificial Intelligence Olympiad (USAAIO). Deadline: Register by April 30, 2027; exam May 7, 2027. Grades 4–6, 7–9. Inaugural single-round AI olympiad for students in grade 8 or below: 40 multiple-choice problems in 60 minutes, taken on a computer with an onsite proctor.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the USA Junior AI Olympiad (USA-J-AIO)?",
+        "answer": "Full-time students in Grade 8 or below (under 16 by August 30, 2027) from anywhere in the world, including Canada."
+      },
+      {
+        "question": "When is the deadline and exam date?",
+        "answer": "Register by April 30, 2027 for the exam on May 7, 2027."
+      },
+      {
+        "question": "What is the exam format and what can students win?",
+        "answer": "A single-round, onsite proctored computer exam with 40 multiple-choice questions in 60 minutes. Top scorers earn Honor Roll, High Honor Roll, or Distinguished Honor Roll awards."
+      }
+    ]
   },
   {
     "slug": "usa-north-america-ai-olympiad-usa-na-aio",
@@ -1738,7 +1816,20 @@
     "officialUrl": "https://www.usaaio.org/usa-na-aio/2027",
     "canonicalUrl": "https://studentcontestfinder.com/contest/usa-north-america-ai-olympiad-usa-na-aio/",
     "metaDescription": "USA-North America AI Olympiad (USA-NA-AIO) by USA Artificial Intelligence Olympiad (USAAIO). Deadline: Register by January 31, 2027; Round 1 exam February 19, 2027. Grades 7–9, 10–12. Proctored AI and machine learning olympiad for K–12 students in the US and Canada, covering ML theory and Python/PyTorch coding. $50 registration fee, with waivers for hardship.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the USA-North America AI Olympiad (USA-NA-AIO)?",
+        "answer": "Canadian citizens, permanent residents, or full-time students in Canada or the US who are under 20 by August 30, 2027. Registration is $50, with waivers available for hardship."
+      },
+      {
+        "question": "When is the deadline and Round 1 exam?",
+        "answer": "Register by January 31, 2027; the proctored Round 1 exam takes place on February 19, 2027."
+      },
+      {
+        "question": "What does the exam cover and what can students win?",
+        "answer": "Machine learning theory and Python/PyTorch coding. Students can earn Honor Roll awards in Round 1 and advance to Round 2 and the USAAIO camp (note: Team USA spots are limited to US students)."
+      }
+    ]
   },
   {
     "slug": "vancouver-writers-fest-youth-writing-contest",
@@ -1761,7 +1852,20 @@
     "officialUrl": "https://writersfest.bc.ca",
     "canonicalUrl": "https://studentcontestfinder.com/contest/vancouver-writers-fest-youth-writing-contest/",
     "metaDescription": "Vancouver Writers Fest Youth Writing Contest by Vancouver Writers Festival. Deadline: May 31, 2027. Grades 4–6, 7–9, 10–12. Annual contest for Grades 5–12; short stories and essays up to 1,000–1,500 words.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Vancouver Writers Fest Youth Writing Contest?",
+        "answer": "Students in Grades 5–12 (Grades 4–6, 7–9, and 10–12) submitting short stories or essays up to 1,000–1,500 words."
+      },
+      {
+        "question": "When is the deadline?",
+        "answer": "May 31, 2027."
+      },
+      {
+        "question": "What can students win?",
+        "answer": "Recognition and publication opportunities for winning entries."
+      }
+    ]
   },
   {
     "slug": "waterloo-chemistry-contests-chem-13-news-and-avogadro",
@@ -1782,7 +1886,20 @@
     "officialUrl": "https://uwaterloo.ca/centre-advanced-science-education/science-contests/chemistry-high-school-exams",
     "canonicalUrl": "https://studentcontestfinder.com/contest/waterloo-chemistry-contests-chem-13-news-and-avogadro/",
     "metaDescription": "Waterloo Chemistry Contests (Chem 13 News & Avogadro) by University of Waterloo – Centre for Advanced Science Education. Deadline: Chem 13 News: register by April 23, 2027, exam May 6. Avogadro: register by April 30, 2027, exam May 13. Grades 10–12. Online 75-minute, 40-question chemistry contests for Grade 11 (Avogadro) and Grade 12 (Chem 13 News) students, held in school each May. Cost is $8 per student.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the Waterloo Chemistry Contests?",
+        "answer": "Grade 11 chemistry students write the Avogadro exam and Grade 12 chemistry students write the Chem 13 News exam. Your teacher must register you ($8 per student)."
+      },
+      {
+        "question": "When are the 2027 registration deadlines and exam dates?",
+        "answer": "Chem 13 News: register by April 23, 2027 (exam May 6). Avogadro: register by April 30, 2027 (exam May 13)."
+      },
+      {
+        "question": "What is the format and what can students win?",
+        "answer": "An online 75-minute, 40-question in-school exam. Students receive Certificates of Distinction or Participation, and Chem 13 News writers admitted to Waterloo's Faculty of Science are eligible for a $1,000 contest award based on participation."
+      }
+    ]
   },
   {
     "slug": "world-scholars-cup-canadian-rounds",
@@ -1805,7 +1922,20 @@
     "officialUrl": "https://www.scholarscup.org/calendar/",
     "canonicalUrl": "https://studentcontestfinder.com/contest/world-scholars-cup-canadian-rounds/",
     "metaDescription": "World Scholar's Cup (Canadian Rounds) by World Scholar's Cup. Deadline: 2027 regional rounds: Montreal Feb 6–7, Vancouver Apr 3–4 (register through the World Scholar's Cup site). Grades 4–6, 7–9, 10–12. International team academic competition with team debate, collaborative writing, a multi-subject challenge and a quiz bowl, built around an annual theme.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can enter the World Scholar's Cup Canadian Rounds?",
+        "answer": "Students in Grades 4–12 competing in teams of three at regional rounds in Montreal or Vancouver."
+      },
+      {
+        "question": "When are the 2027 Canadian regional rounds?",
+        "answer": "Montreal runs February 6–7, 2027 and Vancouver runs April 3–4, 2027. Register through the World Scholar's Cup website."
+      },
+      {
+        "question": "What is the format and what can teams win?",
+        "answer": "Four events built around an annual theme: team debate, collaborative writing, a multi-subject challenge, and a quiz bowl. Teams win medals and trophies, and top teams qualify for Global Rounds and the Tournament of Champions."
+      }
+    ]
   },
   {
     "slug": "world-schools-debating-championships-team-canada",
@@ -1826,6 +1956,19 @@
     "officialUrl": "https://www.wsdcdebating.org",
     "canonicalUrl": "https://studentcontestfinder.com/contest/world-schools-debating-championships-team-canada/",
     "metaDescription": "World Schools Debating Championships – Team Canada by WSDC / Canadian Student Debating Federation. Deadline: July 2027 (annual). Grades 10–12. Global championship for high school debaters; Canadian team selected through CSDF National BP Championships.",
-    "faqs": []
+    "faqs": [
+      {
+        "question": "Who can qualify for Team Canada at the World Schools Debating Championships?",
+        "answer": "High school debaters (Grades 10–12) selected through the Canadian Student Debating Federation (CSDF) National BP Championships."
+      },
+      {
+        "question": "When are the championships held?",
+        "answer": "Annually in July 2027."
+      },
+      {
+        "question": "What do selected students achieve?",
+        "answer": "The opportunity to represent Canada on the national debate team and earn international recognition."
+      }
+    ]
   }
 ]
