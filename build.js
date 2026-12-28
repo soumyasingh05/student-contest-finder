@@ -305,5 +305,310 @@ function main() {
 
   console.log(`Built ${builtCount} contest pages from contests.json`);
 }
+const CATEGORY_META = {
+  'math-contests-canada': {
+    heading: 'Math Contests for Canadian Students',
+    crumb: 'Math Contests in Canada (2026–27)',
+    intro: 'Canadian and international math competitions for students across elementary, middle, and high school, including school-hosted papers and online challenges.',
+  },
+  'essay-competitions-canada': {
+    heading: 'Essay and Writing Competitions for Canadian Students',
+    crumb: 'Essay and Writing Competitions in Canada (2026–27)',
+    intro: 'Writing, poetry, and essay competitions open to Canadian students, ranging from local and national programs to international prizes.',
+  },
+  'debate-competitions-canada': {
+    heading: 'Debate and Public Speaking Contests for Canadian Students',
+    crumb: 'Debate and Public Speaking Contests in Canada (2026–27)',
+    intro: 'Debate tournaments, public speaking challenges, and team academic events open to students in Canada.',
+  },
+  'science-competitions-canada': {
+    heading: 'Science, STEM and Computing Contests for Canadian Students',
+    crumb: 'Science, STEM and Computing Contests in Canada (2026–27)',
+    intro: 'Science fairs, computing and AI olympiads, chemistry exams, and STEM team challenges for Canadian students.',
+  },
+  'art-contests-canada': {
+    heading: 'Art Contests for Canadian Students',
+    crumb: 'Art Contests in Canada (2026–27)',
+    intro: 'Visual art, photography, poster, and creative media competitions open to young artists in Canada.',
+  },
+};
+
+const GRADE_META = {
+  'grades-1-3-contests-canada': {
+    heading: 'Contests for Grades 1–3 in Canada (2026–27)',
+    crumb: 'Contests for Grades 1–3 in Canada (2026–27)',
+    intro: 'Early-elementary contests for Grades 1 to 3 across math, art, and writing, many accessible with family or school support.',
+  },
+  'grades-4-6-contests-canada': {
+    heading: 'Contests for Grades 4–6 in Canada (2026–27)',
+    crumb: 'Contests for Grades 4–6 in Canada (2026–27)',
+    intro: 'Grades 4 to 6, the upper elementary years and the start of middle school, are a good time to try a first contest. Options include math papers, writing contests, science challenges, and art competitions, many of them free or low cost.',
+  },
+  'grades-7-9-contests-canada': {
+    heading: 'Contests for Grades 7–9 in Canada (2026–27)',
+    crumb: 'Contests for Grades 7–9 in Canada (2026–27)',
+    intro: 'Middle and early-high-school contests for Grades 7 to 9 across math, science and computing, writing, debate, and art.',
+  },
+  'grades-10-12-contests-canada': {
+    heading: 'Contests for Grades 10–12 in Canada (2026–27)',
+    crumb: 'Contests for Grades 10–12 in Canada (2026–27)',
+    intro: 'High school competitions for Grades 10 to 12 offering scholarships, cash prizes, olympiad pathways, and national or international recognition.',
+  },
+};
+
+function isContestUpcoming(contest, todayStr) {
+  if (contest.closed) return false;
+  if (!contest.deadlineDate) return false;
+  return contest.deadlineDate >= todayStr;
+}
+
+function sortForListing(a, b, todayStr) {
+  const aUp = isContestUpcoming(a, todayStr) ? 0 : 1;
+  const bUp = isContestUpcoming(b, todayStr) ? 0 : 1;
+  if (aUp !== bUp) return aUp - bUp;
+
+  if (a.deadlineDate && b.deadlineDate) {
+    return a.deadlineDate.localeCompare(b.deadlineDate);
+  }
+  if (a.deadlineDate) return -1;
+  if (b.deadlineDate) return 1;
+  return (a.title || '').localeCompare(b.title || '');
+}
+
+function renderGradeShortList(contest) {
+  const labels = (contest.gradeBuckets || [])
+    .map((b) => GRADE_LABELS[b])
+    .filter(Boolean)
+    .map((lbl) => lbl.replace(/^Grades\s+/, ''));
+  return labels.length > 0 ? `Grades ${labels.join(', ')}` : (contest.gradesText || '');
+}
+
+function renderListingItemCard(item, isUpcoming) {
+  const gradeSummary = renderGradeShortList(item);
+  const badge = getPrizeBadge(item.prize);
+  const dateAttr = escapeHtml(item.deadlineDate || '');
+  const dateLabel = escapeHtml(item.deadlineText || 'Check website');
+  const closedAttr = isUpcoming ? '0' : '1';
+
+  return `    <article class="c" data-closed="${closedAttr}">
+      <h3><a href="/contest/${escapeHtml(item.slug)}/">${escapeHtml(item.title)}</a></h3>
+      <p class="o">${escapeHtml(item.organizer)}</p>
+      <p>${escapeHtml(item.intro)}</p>
+      <p class="m"><span data-d="${dateAttr}">📅 ${dateLabel}</span> · 📚 ${escapeHtml(gradeSummary)} · 🏅 ${escapeHtml(badge)}</p>
+    </article>`;
+}
+
+function renderListingPage({ slug, heading, crumb, intro, items, todayStr, faqs = [] }) {
+  const canonicalUrl = `${SITE_ORIGIN}/${slug}/`;
+  const titleText = `${heading} | Student Contest Finder`;
+  const sorted = [...items].sort((a, b) => sortForListing(a, b, todayStr));
+  const upcoming = sorted.filter((c) => isContestUpcoming(c, todayStr));
+  const other = sorted.filter((c) => !isContestUpcoming(c, todayStr));
+
+  const metaDesc = `${sorted.length} contests for Canadian students (${upcoming.length} open or upcoming), for the 2026–27 season, with deadlines, prizes, and eligibility. Free directory.`;
+
+  const soonItems = upcoming.slice(0, 3).map((c) => `${escapeHtml(c.title)}: ${escapeHtml(c.deadlineText || 'Check website')}`);
+  const soonHtml = soonItems.length > 0
+    ? `\n  <p class="soon"><strong>Next deadlines:</strong> ${soonItems.join('; ')}.</p>`
+    : '';
+
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_ORIGIN}/` },
+      { '@type': 'ListItem', position: 2, name: crumb, item: canonicalUrl },
+    ],
+  };
+
+  const itemListJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: sorted.map((c, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      url: `${SITE_ORIGIN}/contest/${c.slug}/`,
+      name: c.title,
+    })),
+  };
+
+  const faqScript = faqs.length > 0
+    ? `\n<script type="application/ld+json">\n${JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      }, null, 2)}\n</script>`
+    : '';
+
+  const upcomingSectionHtml = upcoming.length > 0
+    ? `\n  <h2>Open and upcoming contests</h2>\n  <section class="list" id="up">\n${upcoming.map((c) => renderListingItemCard(c, true)).join('\n')}\n  </section>`
+    : '';
+
+  const otherSectionHtml = other.length > 0
+    ? `\n  <h2>Other and seasonal contests</h2>\n  <section class="list" id="other">\n${other.map((c) => renderListingItemCard(c, false)).join('\n')}\n  </section>`
+    : '';
+
+  return `<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CXRF48TBVP"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CXRF48TBVP');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${escapeHtml(titleText)}</title>
+<meta name="description" content="${escapeHtml(metaDesc)}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="${escapeHtml(canonicalUrl)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${escapeHtml(canonicalUrl)}">
+<meta property="og:title" content="${escapeHtml(titleText)}">
+<meta property="og:description" content="${escapeHtml(metaDesc)}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+${JSON.stringify(breadcrumbJsonLd)}
+</script>
+<script type="application/ld+json">
+${JSON.stringify(itemListJsonLd)}
+</script>${faqScript}
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><span class="nav-logo-icon">🏆</span><span class="nav-logo-text">Student Contest Finder</span></a>
+  </div>
+</nav>
+<main>
+  <div class="crumbs"><a href="/">Home</a> › ${escapeHtml(crumb)}</div>
+  <h1>${escapeHtml(heading)}</h1>
+  <p class="intro">${escapeHtml(intro)}</p>${soonHtml}
+  <p class="count">${sorted.length} contests listed: ${upcoming.length} open or upcoming, ${other.length} closed or awaiting new dates.</p>${upcomingSectionHtml}${otherSectionHtml}
+</main>
+<footer>
+  <div class="fi">
+    <div>
+      <h4>Browse by category</h4>
+      <a href="/math-contests-canada/">Math contests</a>
+      <a href="/essay-competitions-canada/">Essay contests</a>
+      <a href="/debate-competitions-canada/">Debate contests</a>
+      <a href="/science-competitions-canada/">Science contests</a>
+      <a href="/art-contests-canada/">Arts contests</a>
+    </div>
+    <div>
+      <h4>Browse by grade</h4>
+      <a href="/grades-1-3-contests-canada/">Grades 1–3</a>
+      <a href="/grades-4-6-contests-canada/">Grades 4–6</a>
+      <a href="/grades-7-9-contests-canada/">Grades 7–9</a>
+      <a href="/grades-10-12-contests-canada/">Grades 10–12</a>
+    </div>
+    <p>© 2026 Student Contest Finder · Canada · <a href="/">All contests</a> · <a href="mailto:hello@studentcontestfinder.com">hello@studentcontestfinder.com</a></p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-d]').forEach(function(x){
+  var d=x.getAttribute('data-d');
+  if(d&&new Date(d+'T23:59:59')<new Date())x.insertAdjacentHTML('beforeend',' <em>(past)</em>');
+});
+</script>
+</body>
+</html>
+`;
+}
+
+function buildListingPages(contests, todayStr) {
+  let count = 0;
+
+  for (const [slug, meta] of Object.entries(CATEGORY_META)) {
+    const items = contests.filter((c) => c.categorySlug === slug);
+    const outDir = path.join(ROOT_DIR, slug);
+    fs.mkdirSync(outDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(outDir, 'index.html'),
+      renderListingPage({ slug, ...meta, items, todayStr }),
+      'utf8'
+    );
+    count += 1;
+  }
+
+  const grade46Faqs = [
+    {
+      question: 'Are there contests that only need a parent to enter?',
+      answer: 'Yes. Many writing and art contests accept entries online without a school, but check each listing.',
+    },
+    {
+      question: 'Is it better to start with math or writing?',
+      answer: 'Whichever your child enjoys. A contest they like will build confidence faster than one they dread.',
+    },
+  ];
+
+  for (const [slug, meta] of Object.entries(GRADE_META)) {
+    const items = contests.filter((c) => Array.isArray(c.gradeBuckets) && c.gradeBuckets.includes(slug));
+    const outDir = path.join(ROOT_DIR, slug);
+    fs.mkdirSync(outDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(outDir, 'index.html'),
+      renderListingPage({
+        slug,
+        ...meta,
+        items,
+        todayStr,
+        faqs: slug === 'grades-4-6-contests-canada' ? grade46Faqs : [],
+      }),
+      'utf8'
+    );
+    count += 1;
+  }
+
+  return count;
+}
+
+function main() {
+  const raw = fs.readFileSync(CONTESTS_FILE, 'utf8');
+  const contests = JSON.parse(raw);
+
+  if (!Array.isArray(contests) || contests.length === 0) {
+    throw new Error('contests.json must contain a non-empty array of contests');
+  }
+
+  let builtCount = 0;
+  for (const contest of contests) {
+    if (!contest || !contest.slug) continue;
+    const outDir = path.join(CONTEST_DIR, contest.slug);
+    fs.mkdirSync(outDir, { recursive: true });
+    const outFile = path.join(outDir, 'index.html');
+    fs.writeFileSync(outFile, renderContestPage(contest, contests), 'utf8');
+    builtCount += 1;
+  }
+
+  // --- Count reconciliation check ---
+  const todayStr = new Date().toISOString().slice(0, 10);
+  const byCategory = {};
+  let totalUpcoming = 0;
+
+  for (const c of contests) {
+    const isUpcoming = Boolean(c.deadlineDate && c.deadlineDate >= todayStr);
+    const cat = c.category || 'Uncategorized';
+    if (!byCategory[cat]) byCategory[cat] = { total: 0, upcoming: 0 };
+    byCategory[cat].total += 1;
+    if (isUpcoming) {
+      byCategory[cat].upcoming += 1;
+      totalUpcoming += 1;
+    }
+  }
+
+  // --- Build category and grade listing pages ---
+  const listingCount = buildListingPages(contests, todayStr);
+
+  console.log(`=== Contest Counts (as of ${todayStr}) ===`);
+  console.log(`Total: ${contests.length} | Upcoming: ${totalUpcoming}`);
+  console.table(byCategory);
+
+  console.log(`Built ${builtCount} contest pages and ${listingCount} category/grade pages from contests.json`);
+}
 
 main();
