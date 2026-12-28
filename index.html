@@ -1400,9 +1400,32 @@ function updateCounts(list) {
 }
 
 function setCat(btn) {
-  document.querySelectorAll('.cat-btn').forEach(b => { b.className = 'cat-btn'; });
   activeCat = btn.dataset.cat;
-  btn.classList.add(activeCat === "All" ? 'active-all' : 'active-' + activeCat);
+
+  // Update active pill styling
+  document.querySelectorAll('.cat-btn').forEach(b => {
+    b.className = 'cat-btn';
+  });
+  btn.classList.add(activeCat === 'All' ? 'active-all' : 'active-' + activeCat);
+
+  // When clicking "All", also uncheck "Upcoming only"
+  if (activeCat === 'All') {
+    const upcomingCb = document.getElementById('upcomingOnly');
+    const upcomingLabel = document.getElementById('upcomingLabel');
+    const navSearch = document.getElementById('nav-search');
+    const searchInput = document.getElementById('searchInput');
+    if (navSearch) navSearch.value = '';
+    if (searchInput) searchInput.value = '';
+    const gradeFilter = document.getElementById('gradeFilter');
+    const modeFilter = document.getElementById('modeFilter');
+    const rewardFilter = document.getElementById('rewardFilter');
+    if (gradeFilter) gradeFilter.value = '';
+    if (modeFilter) modeFilter.value = '';
+    if (rewardFilter) rewardFilter.value = '';
+    if (upcomingCb) upcomingCb.checked = false;
+    if (upcomingLabel) upcomingLabel.classList.remove('is-active');
+  }
+
   applyFilters();
 }
 
