@@ -220,6 +220,67 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
   .cat-nav{position:static}
 }
 .browse{display:flex;flex-wrap:wrap;gap:2rem;padding:0 0 1.5rem}.browse div{display:flex;flex-direction:column;gap:.3rem}.browse h4{color:#fff;font-size:13px;margin-bottom:.2rem}.browse a{color:rgba(255,255,255,.6);font-size:13px;text-decoration:none}.browse a:hover{color:#fff}.card-title a{color:inherit;text-decoration:none}.card-title a:hover{text-decoration:underline}
+
+  .nav-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.nav-search {
+  position: relative;
+  flex: 1 1 200px;
+  max-width: 260px;
+}
+
+.nav-search-icon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.nav-search input {
+  width: 100%;
+  padding: 7px 14px 7px 32px;
+  font-size: 13.5px;
+  font-family: Inter, sans-serif;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  outline: none;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-search input::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.nav-search input:focus {
+  background: #fff;
+  border-color: #fff;
+  color: #111827;
+}
+
+.nav-search input:focus::placeholder {
+  color: #6B7280;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
 </style>
 <meta name="p:domain_verify" content="2f0accdf5c5c98c62876ab3b672dc95b"/>
 </head>
@@ -1420,6 +1481,25 @@ document.getElementById('heroUpcoming').textContent = contests.filter(isUpcoming
 document.getElementById('heroTotal').textContent = contests.length;
 document.getElementById('heroSubCount').textContent = contests.length;
 applyFilters();
+</script>
+
+  <script>
+(function () {
+  const navSearch = document.getElementById('nav-search');
+  const mainSearch = document.getElementById('search') || document.querySelector('input[type="search"]:not(#nav-search)');
+  if (!navSearch || !mainSearch) return;
+
+  navSearch.addEventListener('input', function () {
+    mainSearch.value = navSearch.value;
+    mainSearch.dispatchEvent(new Event('input', { bubbles: true }));
+  });
+
+  mainSearch.addEventListener('input', function () {
+    if (navSearch.value !== mainSearch.value) {
+      navSearch.value = mainSearch.value;
+    }
+  });
+})();
 </script>
 </body>
 </html>
