@@ -408,8 +408,11 @@ function renderListingPage({ slug, heading, crumb, intro, items, todayStr, faqs 
   const metaDesc = `${sorted.length} contests for Canadian students (${upcoming.length} open or upcoming), for the 2026–27 season, with deadlines, prizes, and eligibility. Free directory.`;
 
   const soonItems = upcoming.slice(0, 3).map((c) => `${escapeHtml(c.title)}: ${escapeHtml(c.deadlineText || 'Check website')}`);
+  const soonLabel = slug === 'math-contests-canada'
+    ? 'Upcoming contests and important dates:'
+    : 'Next deadlines:';
   const soonHtml = soonItems.length > 0
-    ? `\n  <p class="soon"><strong>Next deadlines:</strong> ${soonItems.join('; ')}.</p>`
+    ? `\n  <p class="soon"><strong>${soonLabel}</strong> ${soonItems.join('; ')}.</p>`
     : '';
 
   const breadcrumbJsonLd = {
