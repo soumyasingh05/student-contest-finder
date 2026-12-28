@@ -570,48 +570,160 @@ function buildListingPages(contests, todayStr) {
   return count;
 }
 
-function main() {
-  const raw = fs.readFileSync(CONTESTS_FILE, 'utf8');
-  const contests = JSON.parse(raw);
-
-  if (!Array.isArray(contests) || contests.length === 0) {
-    throw new Error('contests.json must contain a non-empty array of contests');
-  }
-
-  let builtCount = 0;
-  for (const contest of contests) {
-    if (!contest || !contest.slug) continue;
-    const outDir = path.join(CONTEST_DIR, contest.slug);
-    fs.mkdirSync(outDir, { recursive: true });
-    const outFile = path.join(outDir, 'index.html');
-    fs.writeFileSync(outFile, renderContestPage(contest, contests), 'utf8');
-    builtCount += 1;
-  }
-
-  // --- Count reconciliation check ---
-  const todayStr = new Date().toISOString().slice(0, 10);
-  const byCategory = {};
-  let totalUpcoming = 0;
-
-  for (const c of contests) {
-    const isUpcoming = Boolean(c.deadlineDate && c.deadlineDate >= todayStr);
-    const cat = c.category || 'Uncategorized';
-    if (!byCategory[cat]) byCategory[cat] = { total: 0, upcoming: 0 };
-    byCategory[cat].total += 1;
-    if (isUpcoming) {
-      byCategory[cat].upcoming += 1;
-      totalUpcoming += 1;
-    }
-  }
-
-  // --- Build category and grade listing pages ---
+// --- Build category and grade listing pages ---
   const listingCount = buildListingPages(contests, todayStr);
+
+  // --- Build January–March 2027 deadlines roundup ---
+  buildRoundupPage(contests, todayStr);
 
   console.log(`=== Contest Counts (as of ${todayStr}) ===`);
   console.log(`Total: ${contests.length} | Upcoming: ${totalUpcoming}`);
   console.table(byCategory);
 
-  console.log(`Built ${builtCount} contest pages and ${listingCount} category/grade pages from contests.json`);
+  console.log(`Built ${builtCount} contest pages, ${listingCount} category/grade pages, and 1 deadlines roundup page from contests.json`);
+}
+
+function formatMonthHeading(monthKey) {
+  const names = {
+    '2027-01': 'January 2027 Deadlines',
+    '2027-02': 'February 2027 Deadlines',
+    '2027-03': 'March 2027 Deadlines',
+  };
+  return names[monthKey] || monthKey;
+}
+
+function renderDeadlinesRoundupPage(contests, todayStr) {
+  const slug = 'deadlines-january-march-2027';
+  const canonicalUrl = `${SITE_ORIGIN}/${slug}/`;
+  const heading = 'Canadian Student Contest Deadlines: January–March 2027';
+  const titleText = `${heading} | Student Contest Finder`;
+
+  const inWindow = contests
+    .filter((c) => {
+      if (!c || !c.deadlineDate) return false;
+      return c.deadlineDate >= '2027-01-01' && c.deadlineDate <= '2027-03-31';
+    })
+    .sort((a, b) => a.deadlineDate.localeCompare(b.deadlineDate) || (a.title || '').localeCompare(b.title || ''));
+
+  const byMonth = {
+    '2027-01': [],
+    '2027-02': [],
+    '2027-03': [],
+  };
+
+  for (const c of inWindow) {
+    const key = c.deadlineDate.slice(0, 7);
+    if (byMonth[key]) byMonth[key].push(c);
+  }
+
+  const metaDesc = `Track ${inWindow.length} Canadian K–12 student contests with deadlines between January and March 2027 across Math, Science, Essay, Debate, and Art.`;
+
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_ORIGIN}/` },
+      { '@type': 'ListItem', position: 2, name: 'January–March 2027 Deadlines', item: canonicalUrl },
+    ],
+  };
+
+  const itemListJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: inWindow.map((c, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      url: `${SITE_ORIGIN}/contest/${c.slug}/`,
+      name: c.title,
+    })),
+  };
+
+  const sectionsHtml = Object.entries(byMonth)
+    .filter(([, items]) => items.length > 0)
+    .map(([monthKey, items]) => {
+      const cards = items
+        .map((c) => renderListingItemCard(c, isContestUpcoming(c, todayStr)))
+        .join('\n');
+      return `\n  <h2>${formatMonthHeading(monthKey)} (${items.length})</h2>\n  <section class="list">\n${cards}\n  </section>`;
+    })
+    .join('\n');
+
+  return `<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CXRF48TBVP"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CXRF48TBVP');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>${escapeHtml(titleText)}</title>
+<meta name="description" content="${escapeHtml(metaDesc)}">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="${escapeHtml(canonicalUrl)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${escapeHtml(canonicalUrl)}">
+<meta property="og:title" content="${escapeHtml(titleText)}">
+<meta property="og:description" content="${escapeHtml(metaDesc)}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+${JSON.stringify(breadcrumbJsonLd)}
+</script>
+<script type="application/ld+json">
+${JSON.stringify(itemListJsonLd)}
+</script>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><span class="nav-logo-icon">🏆</span><span class="nav-logo-text">Student Contest Finder</span></a>
+  </div>
+</nav>
+<main>
+  <div class="crumbs"><a href="/">Home</a> › January–March 2027 Deadlines</div>
+  <h1>${escapeHtml(heading)}</h1>
+  <p class="intro">Plan ahead with this month-by-month calendar of Canadian K–12 competitions closing between January 1 and March 31, 2027. Always confirm exact registration cutoffs and rules on the official organizer site.</p>
+  <p class="count">${inWindow.length} contests with deadlines between January and March 2027 (updated from contests.json).</p>${sectionsHtml}
+</main>
+<footer>
+  <div class="fi">
+    <div>
+      <h4>Browse by category</h4>
+      <a href="/math-contests-canada/">Math contests</a>
+      <a href="/essay-competitions-canada/">Essay contests</a>
+      <a href="/debate-competitions-canada/">Debate contests</a>
+      <a href="/science-competitions-canada/">Science contests</a>
+      <a href="/art-contests-canada/">Arts contests</a>
+    </div>
+    <div>
+      <h4>Browse by grade</h4>
+      <a href="/grades-1-3-contests-canada/">Grades 1–3</a>
+      <a href="/grades-4-6-contests-canada/">Grades 4–6</a>
+      <a href="/grades-7-9-contests-canada/">Grades 7–9</a>
+      <a href="/grades-10-12-contests-canada/">Grades 10–12</a>
+    </div>
+    <p>© 2026 Student Contest Finder · Canada · <a href="/">All contests</a> · <a href="mailto:hello@studentcontestfinder.com">hello@studentcontestfinder.com</a></p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-d]').forEach(function(x){
+  var d=x.getAttribute('data-d');
+  if(d&&new Date(d+'T23:59:59')<new Date())x.insertAdjacentHTML('beforeend',' <em>(past)</em>');
+});
+</script>
+</body>
+</html>
+`;
+}
+
+function buildRoundupPage(contests, todayStr) {
+  const outDir = path.join(ROOT_DIR, 'deadlines-january-march-2027');
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(
+    path.join(outDir, 'index.html'),
+    renderDeadlinesRoundupPage(contests, todayStr),
+    'utf8'
+  );
 }
 
 main();
