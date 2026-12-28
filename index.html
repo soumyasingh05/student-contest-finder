@@ -294,7 +294,27 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
     max-width: 100%;
   }
 }
+.hero-stat-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
 
+.hero-stat-btn:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
+  transform: translateY(-1px);
+}
+
+.hero-stat-btn:focus-visible {
+  outline: 2px solid #F9A8B4;
+  outline-offset: 2px;
+}
 </style>
 <meta name="p:domain_verify" content="2f0accdf5c5c98c62876ab3b672dc95b"/>
 </head>
@@ -339,8 +359,14 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:2.5rem 1.5rem}
     <h1>Find the right <em>competition</em> for your student.</h1>
     <p class="hero-sub">Browse <span id="heroSubCount">56</span> verified contests across Math, Science, Essay, Debate, and Arts — from national Canadian programs to worldwide competitions open to Canadian students, Grade K to 12.</p>
     <div class="hero-stats">
-      <div class="hero-stat"><span class="hero-stat-num" id="heroTotal">56</span><span class="hero-stat-label">Total Contests</span></div>
-      <div class="hero-stat"><span class="hero-stat-num" id="heroUpcoming">—</span><span class="hero-stat-label">Upcoming</span></div>
+      <button type="button" class="hero-stat hero-stat-btn" id="heroTotalBtn" onclick="filterFromHero('all')">
+        <span class="hero-stat-num" id="heroTotal">56</span>
+        <span class="hero-stat-label">Total Contests</span>
+      </button>
+      <button type="button" class="hero-stat hero-stat-btn" id="heroUpcomingBtn" onclick="filterFromHero('upcoming')">
+        <span class="hero-stat-num" id="heroUpcoming">—</span>
+        <span class="hero-stat-label">Upcoming</span>
+      </button>
       <div class="hero-stat"><span class="hero-stat-num">5</span><span class="hero-stat-label">Categories</span></div>
       <div class="hero-stat"><span class="hero-stat-num">K–12</span><span class="hero-stat-label">Grade Range</span></div>
     </div>
@@ -1518,6 +1544,30 @@ applyFilters();
     }
   });
 })();
+</script>
+  <script>
+function filterFromHero(mode) {
+  const upcomingCb = document.getElementById('upcomingOnly');
+  const upcomingLabel = document.getElementById('upcomingLabel');
+  const heading = document.querySelector('.directory-heading');
+
+  if (upcomingCb) {
+    upcomingCb.checked = (mode === 'upcoming');
+  }
+  if (upcomingLabel && upcomingCb) {
+    upcomingLabel.classList.toggle('is-active', upcomingCb.checked);
+  }
+
+  if (typeof toggleUpcoming === 'function') {
+    toggleUpcoming();
+  } else if (typeof applyFilters === 'function') {
+    applyFilters();
+  }
+
+  if (heading) {
+    heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
 </script>
 </body>
 </html>
