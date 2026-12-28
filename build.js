@@ -283,13 +283,14 @@ function main() {
     fs.writeFileSync(outFile, renderContestPage(contest, contests), 'utf8');
     builtCount += 1;
   }
-// --- Count reconciliation check ---
-  const today = new Date().toISOString().slice(0, 10);
+
+  // --- Count reconciliation check ---
+  const todayStr = new Date().toISOString().slice(0, 10);
   const byCategory = {};
   let totalUpcoming = 0;
 
   for (const c of contests) {
-    const isUpcoming = Boolean(c.deadlineDate && c.deadlineDate >= today);
+    const isUpcoming = Boolean(c.deadlineDate && c.deadlineDate >= todayStr);
     const cat = c.category || 'Uncategorized';
     if (!byCategory[cat]) byCategory[cat] = { total: 0, upcoming: 0 };
     byCategory[cat].total += 1;
@@ -299,12 +300,19 @@ function main() {
     }
   }
 
-  console.log(`=== Contest Counts (as of ${today}) ===`);
+  // --- Build category and grade listing pages ---
+  const listingCount = buildListingPages(contests, todayStr);
+
+  // --- Build January–March 2027 deadlines roundup ---
+  buildRoundupPage(contests, todayStr);
+
+  console.log(`=== Contest Counts (as of ${todayStr}) ===`);
   console.log(`Total: ${contests.length} | Upcoming: ${totalUpcoming}`);
   console.table(byCategory);
 
-  console.log(`Built ${builtCount} contest pages from contests.json`);
+  console.log(`Built ${builtCount} contest pages, ${listingCount} category/grade pages, and 1 deadlines roundup page from contests.json`);
 }
+
 const CATEGORY_META = {
   'math-contests-canada': {
     heading: 'Math Contests for Canadian Students',
@@ -568,19 +576,6 @@ function buildListingPages(contests, todayStr) {
   }
 
   return count;
-}
-
-// --- Build category and grade listing pages ---
-  const listingCount = buildListingPages(contests, todayStr);
-
-  // --- Build January–March 2027 deadlines roundup ---
-  buildRoundupPage(contests, todayStr);
-
-  console.log(`=== Contest Counts (as of ${todayStr}) ===`);
-  console.log(`Total: ${contests.length} | Upcoming: ${totalUpcoming}`);
-  console.table(byCategory);
-
-  console.log(`Built ${builtCount} contest pages, ${listingCount} category/grade pages, and 1 deadlines roundup page from contests.json`);
 }
 
 function formatMonthHeading(monthKey) {
