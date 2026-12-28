@@ -45,7 +45,7 @@
       "grades-7-9-contests-canada"
     ],
     "deadlineDate": "2027-01-05",
-    "deadlineText": "Jan 21–27, 2027 (register through a school or approved centre by early Jan 2027)",
+    "deadlineText": "Jan 21–27, 2027 (competition manager deadlines: Jan 5, 2027 regular / new managers; Jan 14, 2027 late for returning managers—contact your school or host centre promptly)",
     "eligibility": "Yes",
     "prize": "Certificate: Certificates and Honor Roll recognition (Achievement Roll, Honor Roll, and Distinguished Honor Roll)",
     "format": "In-Person",
@@ -54,19 +54,19 @@
     "canonicalUrl": "https://studentcontestfinder.com/contest/amc-8-american-mathematics-competition/",
     "metaDescription": "AMC 8 (American Mathematics Competition) for Grade 8 and under in Canada. Contest window: Jan 21–27, 2027. Register through a school or approved centre.",
     "faqs": [
-      {
-        "question": "Who can enter AMC 8 (American Mathematics Competition)?",
-        "answer": "Students in Grade 8 and under (Grades 4–6 and 7–9). Open to Canadian students through a school or approved centre."
-      },
-      {
-        "question": "When is the deadline?",
-        "answer": "The 2027 contest window runs January 21–27, 2027. Schools and approved centres typically close registration by early January 2027."
-      },
-      {
-        "question": "What can students win?",
-        "answer": "Certificates and Honor Roll recognition (Achievement Roll for Grade 6 and below, Honor Roll, and Distinguished Honor Roll). AMC 8 does not directly qualify students for AIME; AIME qualification is through AMC 10 and AMC 12."
-      }
-    ]
+  {
+    "question": "Who can enter AMC 8 (American Mathematics Competition)?",
+    "answer": "Students in Grade 8 and below (Grades 4–6 and 7–9) who are under 15.5 years old on the day of the competition. Open to Canadian students through a registered school or approved competition site."
+  },
+  {
+    "question": "When is the deadline?",
+    "answer": "The 2027 contest window runs January 21–27, 2027. The MAA's regular registration deadline for competition managers (and final deadline for new managers) is January 5, 2027, and individual schools or approved centres often set earlier internal sign-up cutoffs—contact your school or host centre promptly."
+  },
+  {
+    "question": "What can students win?",
+    "answer": "Certificates and Honor Roll recognition (Achievement Roll for Grade 6 and below, Honor Roll, and Distinguished Honor Roll). AMC 8 does not directly qualify students for AIME; AIME qualification is through AMC 10 and AMC 12."
+  }
+]
   },
   {
     "slug": "applied-arts-student-awards",
@@ -1699,22 +1699,24 @@
     "categorySlug": "art-contests-canada",
     "gradesText": "Grades 7–9, Grades 10–12",
     "gradeBuckets": [
-      "grades-7-9-contests-canada",
+      "grades-1-3-contests-canada",
+      grades-4-6-contests-canada",
+      grades-7-9-contests-canada",
       "grades-10-12-contests-canada"
     ],
     "deadlineDate": "2027-01-05",
     "deadlineText": "January 5, 2027 (4:00 pm GMT)",
-    "eligibility": "Yes (open worldwide to photographers aged 19 or under on January 5, 2027)",
+    "eligibility": "Photographers aged 19 or under on January 5, 2027. No minimum age specified; parental consent requirements apply to younger entrants (under 16 require parental/guardian consent)",
     "prize": "Recognition: Overall winner gets the Youth Competition Winner title and Sony digital imaging equipment; a shortlist of up to 10 is selected",
     "format": "Online",
-    "intro": "Free international photography competition for young photographers. Enter up to three images taken in 2026.",
+    "intro": "Free international photography competition for young photographers. Enter up to three photographs taken between January 1, 2026 and January 5, 2027.",
     "officialUrl": "https://www.worldphoto.org/youth",
     "canonicalUrl": "https://studentcontestfinder.com/contest/sony-world-photography-awards-youth-competition/",
-    "metaDescription": "Sony World Photography Awards: Youth Competition by World Photography Organisation. Deadline: January 5, 2027 (4:00 pm GMT). Grades 7–9, 10–12. Free international photography competition for young photographers. Enter up to three images taken in 2026.",
-    "faqs": [
+    "metaDescription": "Free international photography competition for young photographers. Enter up to three photographs taken between January 1, 2026 and January 5, 2027.",
+   "faqs": [
       {
         "question": "Who can enter the Sony World Photography Awards Youth Competition?",
-        "answer": "Photographers aged 19 or under on January 5, 2027 from anywhere in the world (Grades 7–12), free to enter. You may submit up to three images taken in 2026."
+        "answer": "Photographers aged 19 or under on January 5, 2027 from anywhere in the world, with no minimum age specified and parental or guardian consent requirements for younger entrants (such as under 16), free to enter. You may submit up to three photographs taken between January 1, 2026 and January 5, 2027."
       },
       {
         "question": "When is the deadline?",
@@ -1809,27 +1811,27 @@
     ],
     "deadlineDate": "2027-01-31",
     "deadlineText": "Register by January 31, 2027; Round 1 exam February 19, 2027",
-    "eligibility": "Yes (Canadian citizens, permanent residents, or full-time students in Canada or the US; under 20 by Aug 30, 2027)",
+    "eligibility": "U.S. or Canadian citizens and permanent residents, or full-time middle/high school students in the U.S. or Canada; under 20 by August 30, 2027 (full-time university students not eligible)",
+    "intro": "Proctored AI and machine learning olympiad covering ML theory and Python/PyTorch coding for eligible U.S./Canadian citizens or permanent residents, or full-time middle/high school students in the U.S. or Canada under age 20 by August 30, 2027 (not open to full-time university students). $50 registration fee, with hardship waivers available.",
     "prize": "Recognition: Honor Roll awards in Round 1; top performers advance to Round 2 and the USAAIO camp. Team USA places are limited to US citizens, permanent residents and students at US schools",
     "format": "In-Person",
-    "intro": "Proctored AI and machine learning olympiad for K–12 students in the US and Canada, covering ML theory and Python/PyTorch coding. $50 registration fee, with waivers for hardship.",
     "officialUrl": "https://www.usaaio.org/usa-na-aio/2027",
     "canonicalUrl": "https://studentcontestfinder.com/contest/usa-north-america-ai-olympiad-usa-na-aio/",
     "metaDescription": "USA-North America AI Olympiad (USA-NA-AIO) by USA Artificial Intelligence Olympiad (USAAIO). Deadline: Register by January 31, 2027; Round 1 exam February 19, 2027. Grades 7–9, 10–12. Proctored AI and machine learning olympiad for K–12 students in the US and Canada, covering ML theory and Python/PyTorch coding. $50 registration fee, with waivers for hardship.",
     "faqs": [
-      {
-        "question": "Who can enter the USA-North America AI Olympiad (USA-NA-AIO)?",
-        "answer": "Canadian citizens, permanent residents, or full-time students in Canada or the US who are under 20 by August 30, 2027. Registration is $50, with waivers available for hardship."
-      },
-      {
-        "question": "When is the deadline and Round 1 exam?",
-        "answer": "Register by January 31, 2027; the proctored Round 1 exam takes place on February 19, 2027."
-      },
-      {
-        "question": "What does the exam cover and what can students win?",
-        "answer": "Machine learning theory and Python/PyTorch coding. Students can earn Honor Roll awards in Round 1 and advance to Round 2 and the USAAIO camp (note: Team USA spots are limited to US students)."
-      }
-    ]
+  {
+    "question": "Who can enter the USA-North America AI Olympiad (USA-NA-AIO)?",
+    "answer": "U.S. or Canadian citizens and permanent residents, or full-time middle or high school students in Canada or the U.S. (not full-time university students), who are under 20 by August 30, 2027. Registration is $50, with waivers available for hardship."
+  },
+  {
+    "question": "When is the deadline and Round 1 exam?",
+    "answer": "Register by January 31, 2027; the proctored Round 1 exam takes place on February 19, 2027."
+  },
+  {
+    "question": "What does the exam cover and what can students win?",
+    "answer": "Machine learning theory and Python/PyTorch coding. Students can earn Honor Roll awards in Round 1 and advance to Round 2 and the USAAIO camp (note: Team USA spots are limited to US students)."
+  }
+]
   },
   {
     "slug": "vancouver-writers-fest-youth-writing-contest",
