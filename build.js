@@ -345,7 +345,7 @@ const GRADE_META = {
   'grades-1-3-contests-canada': {
     heading: 'Contests for Grades 1–3 in Canada (2026–27)',
     crumb: 'Contests for Grades 1–3 in Canada (2026–27)',
-    intro: 'Early-elementary contests for Grades 1 to 3 across math, art, and writing, many accessible with family or school support.',
+    intro: 'Early-elementary contests across math, science and STEM, art, and writing.',
   },
   'grades-4-6-contests-canada': {
     heading: 'Contests for Grades 4–6 in Canada (2026–27)',
