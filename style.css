@@ -142,3 +142,27 @@ main li{margin:.3rem 0}
   height: 100%;
   border: 0;
 }
+
+.page-hero-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 1.5rem;
+  align-items: start;
+  margin-bottom: 1.5rem;
+}
+
+.page-hero-row .yt-embed-side {
+  width: 100%;
+  max-width: 360px;
+  margin: 0;
+}
+
+@media (max-width: 820px) {
+  .page-hero-row {
+    grid-template-columns: 1fr;
+  }
+
+  .page-hero-row .yt-embed-side {
+    max-width: 100%;
+  }
+}
