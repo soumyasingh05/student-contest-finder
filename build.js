@@ -437,6 +437,37 @@ function renderListingPage({ slug, heading, crumb, intro, items, todayStr, faqs 
     ? `\n  <p class="soon"><strong>${soonLabel}</strong> ${soonItems.join('; ')}.</p>`
     : '';
 
+  const soonHtml = soonItems.length > 0
+    ? `\n  <p class="soon"><strong>${soonLabel}</strong> ${soonItems.join('; ')}.</p>`
+    : '';
+
+  const categoryVideos = {
+    'essay-competitions-canada': {
+      id: 'BtSBONLnRqI',
+      title: 'How to Write an Award-Winning Essay',
+    },
+  };
+
+  const video = categoryVideos[slug];
+  const heroHtml = video
+    ? `<div class="page-hero-row">
+    <div class="page-hero-text">
+      <h1>${escapeHtml(heading)}</h1>
+      <p class="intro">${escapeHtml(intro)}</p>
+    </div>
+    <div class="yt-embed-wrap yt-embed-side">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/${video.id}"
+        title="${escapeHtml(video.title)}"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>`
+    : `<h1>${escapeHtml(heading)}</h1>
+  <p class="intro">${escapeHtml(intro)}</p>`;
+
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -510,8 +541,7 @@ ${JSON.stringify(itemListJsonLd)}
 </nav>
 <main>
   <div class="crumbs"><a href="/">Home</a> › ${escapeHtml(crumb)}</div>
-  <h1>${escapeHtml(heading)}</h1>
-  <p class="intro">${escapeHtml(intro)}</p>${soonHtml}
+  ${heroHtml}${soonHtml}
   <p class="count">${sorted.length} contests listed: ${upcoming.length} open or upcoming, ${other.length} closed or awaiting new dates.</p>${upcomingSectionHtml}${otherSectionHtml}
 </main>
 <footer>
