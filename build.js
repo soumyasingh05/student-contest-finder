@@ -30,6 +30,14 @@ function escapeHtml(str = '') {
     .replace(/'/g, '&#39;');
 }
 
+function truncateText(str = '', maxLen = 155) {
+  const clean = String(str).replace(/\s+/g, ' ').trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > 40 ? cut.slice(0, lastSpace) : cut).trim()}…`;
+}
+
 function getPrizeBadge(prizeText = '') {
   const lower = prizeText.toLowerCase();
   if (lower.startsWith('cash')) return 'Cash';
@@ -116,8 +124,13 @@ function renderContestPage(contest, allContests) {
   const categorySlug = contest.categorySlug || 'essay-competitions-canada';
   const categoryLabel = CATEGORY_HEADINGS[categorySlug] || `${contest.category} Contests for Canadian Students`;
   const canonicalUrl = contest.canonicalUrl || `${SITE_ORIGIN}/contest/${contest.slug}/`;
-  const titleText = `${contest.title}: Deadline, Eligibility and Prizes | Student Contest Finder`;
-  const metaDesc = contest.metaDescription || contest.intro || '';
+  const rawTitle = `${contest.title} (2026–27)`;
+  const titleText = rawTitle.length <= 36
+    ? `${rawTitle} | Student Contest Finder`
+    : rawTitle.length <= 48
+      ? `${rawTitle}: Deadline`
+      : truncateText(rawTitle, 60);
+  const metaDesc = truncateText(contest.metaDescription || contest.intro || '', 155);
   const faqs = buildFaqs(contest);
   const similar = getSimilarContests(contest, allContests);
 
@@ -408,7 +421,8 @@ function renderListingItemCard(item, isUpcoming) {
 
 function renderListingPage({ slug, heading, crumb, intro, items, todayStr, faqs = [] }) {
   const canonicalUrl = `${SITE_ORIGIN}/${slug}/`;
-  const titleText = `${heading} | Student Contest Finder`;
+  const baseHeading = heading.includes('2026–27') ? heading : `${heading} (2026–27)`;
+  const titleText = baseHeading.length <= 38 ? `${baseHeading} | Student Contest Finder`: truncateText(baseHeading, 60);
   const sorted = [...items].sort((a, b) => sortForListing(a, b, todayStr));
   const upcoming = sorted.filter((c) => isContestUpcoming(c, todayStr));
   const other = sorted.filter((c) => !isContestUpcoming(c, todayStr));
@@ -591,7 +605,7 @@ function renderDeadlinesRoundupPage(contests, todayStr) {
   const slug = 'deadlines-january-march-2027';
   const canonicalUrl = `${SITE_ORIGIN}/${slug}/`;
   const heading = 'Canadian Student Contest Deadlines: January–March 2027';
-  const titleText = `${heading} | Student Contest Finder`;
+  const titleText = 'Canada Student Contest Deadlines: Jan–Mar 2027';
 
   const inWindow = contests
     .filter((c) => {
@@ -678,7 +692,7 @@ ${JSON.stringify(itemListJsonLd)}
   <div class="crumbs"><a href="/">Home</a> › January–March 2027 Deadlines</div>
   <h1>${escapeHtml(heading)}</h1>
   <p class="intro">Plan ahead with this month-by-month calendar of Canadian K–12 competitions closing between January 1 and March 31, 2027. Always confirm exact registration cutoffs and rules on the official organizer site.</p>
-  <p class="count">${inWindow.length} contests with deadlines between January and March 2027 (updated from contests.json).</p>${sectionsHtml}
+  <p class="count">${inWindow.length} contests with deadlines between January and March 2027.</p>${sectionsHtml}
 </main>
 <footer>
   <div class="fi">
